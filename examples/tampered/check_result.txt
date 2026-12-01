@@ -1,0 +1,4 @@
+  !! $48K         NOT FOUND in source data
+  !! 14.2%        CHECK LABEL: real number, but it belongs to locations_sorted_by_revenue_variance[Westside].units_variance_pct
+  !! $32K         CHECK LABEL: real number, but it belongs to locations_sorted_by_revenue_variance[Westside].revenue_variance
+34 of 37 numbers verified. REVIEW NEEDED: $48K, 14.2%, $32K

@@ -1,0 +1,1205 @@
+{
+  "company": "Ridgeback Provisions (fictional)",
+  "period": "2026-10",
+  "period_label": "October 2026",
+  "notes": [
+    "Variances are actual minus budget. Negative = unfavorable for revenue and gross profit.",
+    "Bridges: volume + mix + price (+ unit_cost for gross profit) = total variance.",
+    "Company bridge = sum of location bridges; mix is product mix within each location."
+  ],
+  "company_totals": {
+    "budget_revenue": {
+      "value": 2004800.0,
+      "display": "$2.00M",
+      "kind": "currency"
+    },
+    "actual_revenue": {
+      "value": 2005227.31,
+      "display": "$2.01M",
+      "kind": "currency"
+    },
+    "revenue_variance": {
+      "value": 427.31,
+      "display": "$427",
+      "kind": "currency"
+    },
+    "revenue_variance_pct": {
+      "value": 0.0213,
+      "display": "+0.0%",
+      "kind": "pct"
+    },
+    "budget_gross_profit": {
+      "value": 772240.0,
+      "display": "$772K",
+      "kind": "currency"
+    },
+    "actual_gross_profit": {
+      "value": 753944.58,
+      "display": "$754K",
+      "kind": "currency"
+    },
+    "gross_profit_variance": {
+      "value": -18295.42,
+      "display": "-$18K",
+      "kind": "currency"
+    },
+    "gross_profit_variance_pct": {
+      "value": -2.3691,
+      "display": "-2.4%",
+      "kind": "pct"
+    },
+    "budget_gross_margin": {
+      "value": 38.5196,
+      "display": "38.5%",
+      "kind": "pct"
+    },
+    "actual_gross_margin": {
+      "value": 37.599,
+      "display": "37.6%",
+      "kind": "pct"
+    },
+    "gross_margin_change": {
+      "value": -0.9206,
+      "display": "-0.9 pts",
+      "kind": "pts"
+    },
+    "units_variance_pct": {
+      "value": -2.422,
+      "display": "-2.4%",
+      "kind": "pct"
+    },
+    "revenue_bridge": {
+      "volume": {
+        "value": -48557.02,
+        "display": "-$49K",
+        "kind": "currency"
+      },
+      "mix": {
+        "value": 13738.02,
+        "display": "$14K",
+        "kind": "currency"
+      },
+      "price": {
+        "value": 35246.31,
+        "display": "$35K",
+        "kind": "currency"
+      }
+    },
+    "gross_profit_bridge": {
+      "volume": {
+        "value": -18703.95,
+        "display": "-$19K",
+        "kind": "currency"
+      },
+      "mix": {
+        "value": 7107.85,
+        "display": "$7.1K",
+        "kind": "currency"
+      },
+      "price": {
+        "value": 35246.31,
+        "display": "$35K",
+        "kind": "currency"
+      },
+      "unit_cost": {
+        "value": -41945.63,
+        "display": "-$42K",
+        "kind": "currency"
+      }
+    }
+  },
+  "counts": {
+    "locations": {
+      "value": 8,
+      "display": "8",
+      "kind": "count"
+    },
+    "locations_below_revenue_budget": {
+      "value": 2,
+      "display": "2",
+      "kind": "count"
+    },
+    "locations_below_gross_profit_budget": {
+      "value": 7,
+      "display": "7",
+      "kind": "count"
+    },
+    "categories": {
+      "value": 4,
+      "display": "4",
+      "kind": "count"
+    }
+  },
+  "locations_sorted_by_revenue_variance": [
+    {
+      "location": "Westside",
+      "budget_revenue": {
+        "value": 275660.0,
+        "display": "$276K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 243389.15,
+        "display": "$243K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": -32270.85,
+        "display": "-$32K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": -11.7068,
+        "display": "-11.7%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 106183.0,
+        "display": "$106K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 91745.5,
+        "display": "$92K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -14437.5,
+        "display": "-$14K",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -13.5968,
+        "display": "-13.6%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.695,
+        "display": "37.7%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -0.8246,
+        "display": "-0.8 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -14.1812,
+        "display": "-14.2%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -39091.85,
+          "display": "-$39K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 1768.35,
+          "display": "$1.8K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 5052.65,
+          "display": "$5.1K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -15058.01,
+          "display": "-$15K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 620.11,
+          "display": "$620",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 5052.65,
+          "display": "$5.1K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -5052.25,
+          "display": "-$5.1K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "Eastside",
+      "budget_revenue": {
+        "value": 250600.0,
+        "display": "$251K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 250462.93,
+        "display": "$250K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": -137.07,
+        "display": "-$137",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": -0.0547,
+        "display": "-0.1%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 96530.0,
+        "display": "$97K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 93751.21,
+        "display": "$94K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -2778.79,
+        "display": "-$2.8K",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -2.8787,
+        "display": "-2.9%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.4312,
+        "display": "37.4%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.0884,
+        "display": "-1.1 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -1.8397,
+        "display": "-1.8%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -4610.34,
+          "display": "-$4.6K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 657.84,
+          "display": "$658",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 3815.43,
+          "display": "$3.8K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -1775.88,
+          "display": "-$1.8K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 246.48,
+          "display": "$246",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 3815.43,
+          "display": "$3.8K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -5064.82,
+          "display": "-$5.1K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "University",
+      "budget_revenue": {
+        "value": 200480.0,
+        "display": "$200K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 201610.43,
+        "display": "$202K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 1130.43,
+        "display": "$1.1K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 0.5639,
+        "display": "+0.6%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 77224.0,
+        "display": "$77K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 75559.82,
+        "display": "$76K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -1664.18,
+        "display": "-$1.7K",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -2.155,
+        "display": "-2.2%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.4781,
+        "display": "37.5%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.0414,
+        "display": "-1.0 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -2.5828,
+        "display": "-2.6%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -5177.9,
+          "display": "-$5.2K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 2242.9,
+          "display": "$2.2K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4065.43,
+          "display": "$4.1K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -1994.5,
+          "display": "-$2.0K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 804.2,
+          "display": "$804",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4065.43,
+          "display": "$4.1K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -4539.31,
+          "display": "-$4.5K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "Airport",
+      "budget_revenue": {
+        "value": 175420.0,
+        "display": "$175K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 176845.25,
+        "display": "$177K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 1425.25,
+        "display": "$1.4K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 0.8125,
+        "display": "+0.8%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 67571.0,
+        "display": "$68K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 66055.5,
+        "display": "$66K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -1515.5,
+        "display": "-$1.5K",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -2.2428,
+        "display": "-2.2%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.3521,
+        "display": "37.4%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.1674,
+        "display": "-1.2 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -2.2051,
+        "display": "-2.2%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -3868.15,
+          "display": "-$3.9K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 2122.65,
+          "display": "$2.1K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 3170.75,
+          "display": "$3.2K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -1489.99,
+          "display": "-$1.5K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 822.89,
+          "display": "$823",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 3170.75,
+          "display": "$3.2K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -4019.15,
+          "display": "-$4.0K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "Downtown",
+      "budget_revenue": {
+        "value": 325780.0,
+        "display": "$326K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 327495.13,
+        "display": "$327K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 1715.13,
+        "display": "$1.7K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 0.5265,
+        "display": "+0.5%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 125489.0,
+        "display": "$125K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 124673.55,
+        "display": "$125K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -815.45,
+        "display": "-$815",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -0.6498,
+        "display": "-0.6%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 38.0688,
+        "display": "38.1%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -0.4507,
+        "display": "-0.5 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -1.6752,
+        "display": "-1.7%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -5457.32,
+          "display": "-$5.5K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 2260.32,
+          "display": "$2.3K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4912.13,
+          "display": "$4.9K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -2102.13,
+          "display": "-$2.1K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 2675.03,
+          "display": "$2.7K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4912.13,
+          "display": "$4.9K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -6300.48,
+          "display": "-$6.3K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "North Hills",
+      "budget_revenue": {
+        "value": 225540.0,
+        "display": "$226K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 229140.08,
+        "display": "$229K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 3600.08,
+        "display": "$3.6K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 1.5962,
+        "display": "+1.6%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 86877.0,
+        "display": "$87K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 86247.35,
+        "display": "$86K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -629.65,
+        "display": "-$630",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -0.7248,
+        "display": "-0.7%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.6396,
+        "display": "37.6%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -0.88,
+        "display": "-0.9 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -0.9717,
+        "display": "-1.0%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -2191.66,
+          "display": "-$2.2K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 1518.66,
+          "display": "$1.5K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4273.08,
+          "display": "$4.3K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -844.22,
+          "display": "-$844",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 577.92,
+          "display": "$578",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4273.08,
+          "display": "$4.3K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -4636.43,
+          "display": "-$4.6K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "Riverside",
+      "budget_revenue": {
+        "value": 250600.0,
+        "display": "$251K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 255602.75,
+        "display": "$256K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 5002.75,
+        "display": "$5.0K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 1.9963,
+        "display": "+2.0%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 96530.0,
+        "display": "$97K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 95685.22,
+        "display": "$96K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -844.78,
+        "display": "-$845",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": -0.8751,
+        "display": "-0.9%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.4351,
+        "display": "37.4%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.0844,
+        "display": "-1.1 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": -0.6341,
+        "display": "-0.6%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": -1589.17,
+          "display": "-$1.6K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 1990.17,
+          "display": "$2.0K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4601.75,
+          "display": "$4.6K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": -612.14,
+          "display": "-$612",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 742.74,
+          "display": "$743",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 4601.75,
+          "display": "$4.6K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -5577.13,
+          "display": "-$5.6K",
+          "kind": "currency"
+        }
+      }
+    },
+    {
+      "location": "Lakeview",
+      "budget_revenue": {
+        "value": 300720.0,
+        "display": "$301K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 320681.59,
+        "display": "$321K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 19961.59,
+        "display": "$20K",
+        "kind": "currency"
+      },
+      "revenue_variance_pct": {
+        "value": 6.6379,
+        "display": "+6.6%",
+        "kind": "pct"
+      },
+      "budget_gross_profit": {
+        "value": 115836.0,
+        "display": "$116K",
+        "kind": "currency"
+      },
+      "actual_gross_profit": {
+        "value": 120226.43,
+        "display": "$120K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": 4390.43,
+        "display": "$4.4K",
+        "kind": "currency"
+      },
+      "gross_profit_variance_pct": {
+        "value": 3.7902,
+        "display": "+3.8%",
+        "kind": "pct"
+      },
+      "budget_gross_margin": {
+        "value": 38.5196,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 37.4909,
+        "display": "37.5%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.0286,
+        "display": "-1.0 pts",
+        "kind": "pts"
+      },
+      "units_variance_pct": {
+        "value": 4.4657,
+        "display": "+4.5%",
+        "kind": "pct"
+      },
+      "revenue_bridge": {
+        "volume": {
+          "value": 13429.37,
+          "display": "$13K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 1177.13,
+          "display": "$1.2K",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 5355.09,
+          "display": "$5.4K",
+          "kind": "currency"
+        }
+      },
+      "gross_profit_bridge": {
+        "volume": {
+          "value": 5172.93,
+          "display": "$5.2K",
+          "kind": "currency"
+        },
+        "mix": {
+          "value": 618.47,
+          "display": "$618",
+          "kind": "currency"
+        },
+        "price": {
+          "value": 5355.09,
+          "display": "$5.4K",
+          "kind": "currency"
+        },
+        "unit_cost": {
+          "value": -6756.06,
+          "display": "-$6.8K",
+          "kind": "currency"
+        }
+      }
+    }
+  ],
+  "categories_sorted_by_gross_profit_variance": [
+    {
+      "category": "Beef",
+      "budget_revenue": {
+        "value": 940800.0,
+        "display": "$941K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 959124.56,
+        "display": "$959K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 18324.56,
+        "display": "$18K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -12300.71,
+        "display": "-$12K",
+        "kind": "currency"
+      },
+      "units_variance_pct": {
+        "value": -1.8735,
+        "display": "-1.9%",
+        "kind": "pct"
+      },
+      "avg_price_change_pct": {
+        "value": 3.8942,
+        "display": "+3.9%",
+        "kind": "pct"
+      },
+      "avg_unit_cost_change_pct": {
+        "value": 7.013,
+        "display": "+7.0%",
+        "kind": "pct"
+      },
+      "price_effect": {
+        "value": 35950.56,
+        "display": "$36K",
+        "kind": "currency"
+      },
+      "unit_cost_effect": {
+        "value": -42082.17,
+        "display": "-$42K",
+        "kind": "currency"
+      },
+      "budget_gross_margin": {
+        "value": 35.0,
+        "display": "35.0%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 33.0488,
+        "display": "33.0%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -1.9512,
+        "display": "-2.0 pts",
+        "kind": "pts"
+      }
+    },
+    {
+      "category": "Poultry",
+      "budget_revenue": {
+        "value": 392000.0,
+        "display": "$392K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 369178.26,
+        "display": "$369K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": -22821.74,
+        "display": "-$23K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -8336.75,
+        "display": "-$8.3K",
+        "kind": "currency"
+      },
+      "units_variance_pct": {
+        "value": -5.9056,
+        "display": "-5.9%",
+        "kind": "pct"
+      },
+      "avg_price_change_pct": {
+        "value": 0.089,
+        "display": "+0.1%",
+        "kind": "pct"
+      },
+      "avg_unit_cost_change_pct": {
+        "value": -0.0577,
+        "display": "-0.1%",
+        "kind": "pct"
+      },
+      "price_effect": {
+        "value": 328.26,
+        "display": "$328",
+        "kind": "currency"
+      },
+      "unit_cost_effect": {
+        "value": 131.99,
+        "display": "$132",
+        "kind": "currency"
+      },
+      "budget_gross_margin": {
+        "value": 38.0,
+        "display": "38.0%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 38.0909,
+        "display": "38.1%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": 0.0909,
+        "display": "+0.1 pts",
+        "kind": "pts"
+      }
+    },
+    {
+      "category": "Pork",
+      "budget_revenue": {
+        "value": 364000.0,
+        "display": "$364K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 360227.75,
+        "display": "$360K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": -3772.25,
+        "display": "-$3.8K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": -1769.18,
+        "display": "-$1.8K",
+        "kind": "currency"
+      },
+      "units_variance_pct": {
+        "value": -0.9321,
+        "display": "-0.9%",
+        "kind": "pct"
+      },
+      "avg_price_change_pct": {
+        "value": -0.1052,
+        "display": "-0.1%",
+        "kind": "pct"
+      },
+      "avg_unit_cost_change_pct": {
+        "value": 0.0383,
+        "display": "+0.0%",
+        "kind": "pct"
+      },
+      "price_effect": {
+        "value": -379.25,
+        "display": "-$379",
+        "kind": "currency"
+      },
+      "unit_cost_effect": {
+        "value": -84.93,
+        "display": "-$85",
+        "kind": "currency"
+      },
+      "budget_gross_margin": {
+        "value": 38.4615,
+        "display": "38.5%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 38.3732,
+        "display": "38.4%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -0.0884,
+        "display": "-0.1 pts",
+        "kind": "pts"
+      }
+    },
+    {
+      "category": "Prepared Foods",
+      "budget_revenue": {
+        "value": 308000.0,
+        "display": "$308K",
+        "kind": "currency"
+      },
+      "actual_revenue": {
+        "value": 316696.74,
+        "display": "$317K",
+        "kind": "currency"
+      },
+      "revenue_variance": {
+        "value": 8696.74,
+        "display": "$8.7K",
+        "kind": "currency"
+      },
+      "gross_profit_variance": {
+        "value": 4111.22,
+        "display": "$4.1K",
+        "kind": "currency"
+      },
+      "units_variance_pct": {
+        "value": 3.0357,
+        "display": "+3.0%",
+        "kind": "pct"
+      },
+      "avg_price_change_pct": {
+        "value": -0.2058,
+        "display": "-0.2%",
+        "kind": "pct"
+      },
+      "avg_unit_cost_change_pct": {
+        "value": -0.0564,
+        "display": "-0.1%",
+        "kind": "pct"
+      },
+      "price_effect": {
+        "value": -653.26,
+        "display": "-$653",
+        "kind": "currency"
+      },
+      "unit_cost_effect": {
+        "value": 89.48,
+        "display": "$89",
+        "kind": "currency"
+      },
+      "budget_gross_margin": {
+        "value": 50.0,
+        "display": "50.0%",
+        "kind": "pct"
+      },
+      "actual_gross_margin": {
+        "value": 49.9251,
+        "display": "49.9%",
+        "kind": "pct"
+      },
+      "gross_margin_change": {
+        "value": -0.0749,
+        "display": "-0.1 pts",
+        "kind": "pts"
+      }
+    }
+  ]
+}

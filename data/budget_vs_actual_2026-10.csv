@@ -1,0 +1,33 @@
+period,location,category,budget_units,budget_price,budget_unit_cost,actual_units,actual_price,actual_unit_cost
+2026-10,Downtown,Beef,10920,14.0,9.1,10188,14.51,9.75
+2026-10,Downtown,Pork,9100,6.5,4.0,8944,6.5,3.99
+2026-10,Downtown,Poultry,12740,5.0,3.1,11878,5.0,3.09
+2026-10,Downtown,Prepared Foods,4550,11.0,5.5,5675,10.95,5.48
+2026-10,Westside,Beef,9240,14.0,9.1,8103,14.61,9.7
+2026-10,Westside,Pork,7700,6.5,4.0,6691,6.51,4.02
+2026-10,Westside,Poultry,10780,5.0,3.1,8981,4.99,3.11
+2026-10,Westside,Prepared Foods,3850,11.0,5.5,3318,11.04,5.49
+2026-10,Eastside,Beef,8400,14.0,9.1,8280,14.51,9.72
+2026-10,Eastside,Pork,7000,6.5,4.0,7089,6.48,4.0
+2026-10,Eastside,Poultry,9800,5.0,3.1,9364,4.99,3.1
+2026-10,Eastside,Prepared Foods,3500,11.0,5.5,3439,10.95,5.48
+2026-10,North Hills,Beef,7560,14.0,9.1,7615,14.55,9.72
+2026-10,North Hills,Pork,6300,6.5,4.0,6322,6.5,3.99
+2026-10,North Hills,Poultry,8820,5.0,3.1,8483,5.01,3.09
+2026-10,North Hills,Prepared Foods,3150,11.0,5.5,3159,11.0,5.52
+2026-10,Airport,Beef,5880,14.0,9.1,5934,14.53,9.78
+2026-10,Airport,Pork,4900,6.5,4.0,4825,6.49,4.01
+2026-10,Airport,Poultry,6860,5.0,3.1,6422,5.0,3.09
+2026-10,Airport,Prepared Foods,2450,11.0,5.5,2466,11.03,5.5
+2026-10,Riverside,Beef,8400,14.0,9.1,8526,14.53,9.75
+2026-10,Riverside,Pork,7000,6.5,4.0,7026,6.51,4.0
+2026-10,Riverside,Poultry,9800,5.0,3.1,9443,5.02,3.1
+2026-10,Riverside,Prepared Foods,3500,11.0,5.5,3523,10.95,5.51
+2026-10,University,Beef,6720,14.0,9.1,6760,14.63,9.77
+2026-10,University,Pork,5600,6.5,4.0,5552,6.49,4.01
+2026-10,University,Poultry,7840,5.0,3.1,7298,5.0,3.09
+2026-10,University,Prepared Foods,2800,11.0,5.5,2757,10.95,5.51
+2026-10,Lakeview,Beef,10080,14.0,9.1,10535,14.52,9.73
+2026-10,Lakeview,Pork,8400,6.5,4.0,9029,6.47,4.0
+2026-10,Lakeview,Poultry,11760,5.0,3.1,11901,5.02,3.11
+2026-10,Lakeview,Prepared Foods,4200,11.0,5.5,4513,10.98,5.5

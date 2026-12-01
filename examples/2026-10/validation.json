@@ -1,0 +1,344 @@
+{
+  "summary": {
+    "numbers_checked": 37,
+    "verified": 37,
+    "unverified": [],
+    "check_label": [],
+    "passed": true
+  },
+  "checks": [
+    {
+      "text": "$18K",
+      "value": 18000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_variance",
+      "sentence": "**October 2026: Revenue on budget, gross profit $18K short**"
+    },
+    {
+      "text": "$2.01M",
+      "value": 2009999.9999999998,
+      "kind": "currency",
+      "tolerance": 5000.0,
+      "status": "verified",
+      "matched_fact": "company_totals.actual_revenue",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "$427",
+      "value": 427.0,
+      "kind": "currency",
+      "tolerance": 0.5,
+      "status": "verified",
+      "matched_fact": "company_totals.revenue_variance",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "$754K",
+      "value": 754000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.actual_gross_profit",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "$18K",
+      "value": 18000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_variance",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "2.4%",
+      "value": 2.4,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_variance_pct",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "$772K",
+      "value": 772000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.budget_gross_profit",
+      "sentence": "Revenue of $2.01M was on budget ($427 above), but gross profit of $754K came in $18K (2.4%) below the $772K budget."
+    },
+    {
+      "text": "$42K",
+      "value": 42000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].unit_cost_effect",
+      "sentence": "**Beef unit cost (largest impact):** Unit cost cut gross profit by $42K, almost all of it in Beef."
+    },
+    {
+      "text": "7.0%",
+      "value": 7.0,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].avg_unit_cost_change_pct",
+      "sentence": "Beef cost per unit rose +7.0% but price rose only +3.9%."
+    },
+    {
+      "text": "3.9%",
+      "value": 3.9,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].avg_price_change_pct",
+      "sentence": "Beef cost per unit rose +7.0% but price rose only +3.9%."
+    },
+    {
+      "text": "$36K",
+      "value": 36000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].price_effect",
+      "sentence": "That price increase added $36K, which did not cover the $42K cost hit."
+    },
+    {
+      "text": "$42K",
+      "value": 42000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_bridge.unit_cost",
+      "sentence": "That price increase added $36K, which did not cover the $42K cost hit."
+    },
+    {
+      "text": "$18K",
+      "value": 18000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].revenue_variance",
+      "sentence": "Beef revenue was $18K above budget, yet its gross profit was $12K below."
+    },
+    {
+      "text": "$12K",
+      "value": 12000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].gross_profit_variance",
+      "sentence": "Beef revenue was $18K above budget, yet its gross profit was $12K below."
+    },
+    {
+      "text": "2.4%",
+      "value": 2.4,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_variance_pct",
+      "sentence": "**Volume:** Units were 2.4% below budget, which cost $19K of gross profit."
+    },
+    {
+      "text": "$19K",
+      "value": 19000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_bridge.volume",
+      "sentence": "**Volume:** Units were 2.4% below budget, which cost $19K of gross profit."
+    },
+    {
+      "text": "14.2%",
+      "value": 14.2,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Westside].units_variance_pct",
+      "sentence": "Westside caused most of it: its units fell 14.2%, revenue was $32K below budget and gross profit was $14K below."
+    },
+    {
+      "text": "$32K",
+      "value": 32000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Westside].revenue_variance",
+      "sentence": "Westside caused most of it: its units fell 14.2%, revenue was $32K below budget and gross profit was $14K below."
+    },
+    {
+      "text": "$14K",
+      "value": 14000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Westside].gross_profit_variance",
+      "sentence": "Westside caused most of it: its units fell 14.2%, revenue was $32K below budget and gross profit was $14K below."
+    },
+    {
+      "text": "$23K",
+      "value": 23000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Poultry].revenue_variance",
+      "sentence": "**Poultry volume:** Poultry revenue was $23K below budget on 5.9% fewer units, which cost $8.3K of gross profit."
+    },
+    {
+      "text": "5.9%",
+      "value": 5.9,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Poultry].units_variance_pct",
+      "sentence": "**Poultry volume:** Poultry revenue was $23K below budget on 5.9% fewer units, which cost $8.3K of gross profit."
+    },
+    {
+      "text": "$8.3K",
+      "value": 8300.0,
+      "kind": "currency",
+      "tolerance": 50.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Poultry].gross_profit_variance",
+      "sentence": "**Poultry volume:** Poultry revenue was $23K below budget on 5.9% fewer units, which cost $8.3K of gross profit."
+    },
+    {
+      "text": "$35K",
+      "value": 35000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "company_totals.revenue_bridge.price",
+      "sentence": "**Offsets:** Price added $35K and product mix added $7.1K."
+    },
+    {
+      "text": "$7.1K",
+      "value": 7100.0,
+      "kind": "currency",
+      "tolerance": 50.0,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_profit_bridge.mix",
+      "sentence": "**Offsets:** Price added $35K and product mix added $7.1K."
+    },
+    {
+      "text": "$20K",
+      "value": 20000.0,
+      "kind": "currency",
+      "tolerance": 500.0,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Lakeview].revenue_variance",
+      "sentence": "Lakeview beat revenue budget by $20K and gross profit by $4.4K, mostly on volume."
+    },
+    {
+      "text": "$4.4K",
+      "value": 4400.0,
+      "kind": "currency",
+      "tolerance": 50.0,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Lakeview].gross_profit_variance",
+      "sentence": "Lakeview beat revenue budget by $20K and gross profit by $4.4K, mostly on volume."
+    },
+    {
+      "text": "$4.1K",
+      "value": 4100.0,
+      "kind": "currency",
+      "tolerance": 50.0,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Prepared Foods].gross_profit_variance",
+      "sentence": "Prepared Foods added $4.1K."
+    },
+    {
+      "text": "37.6%",
+      "value": 37.6,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "company_totals.actual_gross_margin",
+      "sentence": "Gross margin was 37.6% against a 38.5% budget, down 0.9 pts."
+    },
+    {
+      "text": "38.5%",
+      "value": 38.5,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "company_totals.budget_gross_margin",
+      "sentence": "Gross margin was 37.6% against a 38.5% budget, down 0.9 pts."
+    },
+    {
+      "text": "0.9 pts",
+      "value": 0.9,
+      "kind": "pts",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "company_totals.gross_margin_change",
+      "sentence": "Gross margin was 37.6% against a 38.5% budget, down 0.9 pts."
+    },
+    {
+      "text": "33.0%",
+      "value": 33.0,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].actual_gross_margin",
+      "sentence": "Beef margin fell to 33.0% from 35.0%, and 7 of 8 locations missed their gross profit budget."
+    },
+    {
+      "text": "35.0%",
+      "value": 35.0,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].budget_gross_margin",
+      "sentence": "Beef margin fell to 33.0% from 35.0%, and 7 of 8 locations missed their gross profit budget."
+    },
+    {
+      "text": "7",
+      "value": 7.0,
+      "kind": "plain",
+      "tolerance": 0.5,
+      "status": "verified",
+      "matched_fact": "counts.locations_below_gross_profit_budget",
+      "sentence": "Beef margin fell to 33.0% from 35.0%, and 7 of 8 locations missed their gross profit budget."
+    },
+    {
+      "text": "8",
+      "value": 8.0,
+      "kind": "plain",
+      "tolerance": 0.5,
+      "status": "verified",
+      "matched_fact": "counts.locations",
+      "sentence": "Beef margin fell to 33.0% from 35.0%, and 7 of 8 locations missed their gross profit budget."
+    },
+    {
+      "text": "7.0%",
+      "value": 7.0,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Beef].avg_unit_cost_change_pct",
+      "sentence": "**Beef cost:** Ask purchasing whether the +7.0% Beef cost increase is a lasting supplier change or a temporary spike."
+    },
+    {
+      "text": "14.2%",
+      "value": 14.2,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "locations_sorted_by_revenue_variance[Westside].units_variance_pct",
+      "sentence": "**Westside:** Ask the regional lead why units fell 14.2% (local competition, staffing, or store operations?) and what the plan is to recover."
+    },
+    {
+      "text": "5.9%",
+      "value": 5.9,
+      "kind": "pct",
+      "tolerance": 0.05,
+      "status": "verified",
+      "matched_fact": "categories_sorted_by_gross_profit_variance[Poultry].units_variance_pct",
+      "sentence": "**Poultry:** Confirm whether the 5.9% unit decline reflects lower customer demand or stock availability problems before changing the forecast."
+    }
+  ]
+}
