@@ -98,3 +98,31 @@ def test_real_number_on_wrong_location_is_flagged(facts):
 def test_company_totals_allowed_in_named_sentences(facts):
     text = "Unit cost cut gross profit by $42K, almost all of it in Beef."
     assert validate.summary(validate.validate(text, facts))["passed"]
+
+
+# ---------- the action log ----------
+
+def test_action_log_effects_tie_to_company(df):
+    from vca import actions
+    e = actions.effects(df).groupby("driver").impact.sum()
+    total = variance.company(df)
+    assert e["unit_cost"] == pytest.approx(total.gp_cost)
+    assert e["price"] == pytest.approx(total.gp_price)
+    assert e["volume"] == pytest.approx(total.gp_volume)
+    assert e["mix"] == pytest.approx(total.gp_mix)
+
+
+def test_action_log_picks_largest_unfavorable_with_owners(df):
+    from vca import actions
+    log, cov = actions.build(df)
+    assert (log["GP impact"] < 0).all()
+    assert list(log["GP impact"]) == sorted(log["GP impact"])
+    assert (log.iloc[0].Area, log.iloc[0].Driver, log.iloc[0].Owner) == ("Beef", "Unit cost", "Purchasing")
+    assert ("Westside", "Volume", "Westside store manager") in set(zip(log.Area, log.Driver, log.Owner))
+    assert 0 < cov["covered"] <= cov["total_unfavorable"]
+    assert (log["Review at"] == "November 2026 close").all()
+
+
+def test_next_close_rolls_over_year():
+    from vca import actions
+    assert actions.next_close("2026-12") == "January 2027 close"

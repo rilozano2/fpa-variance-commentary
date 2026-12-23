@@ -26,6 +26,16 @@ Gross margin was 37.6% against a 38.5% budget, down 0.9 pts. Beef margin fell to
 
 ---
 
+## Action log
+
+| ID | Area | Driver | GP impact | Owner | Proposed action (to confirm) | Review at | Status |
+|---|---|---|---:|---|---|---|---|
+| A1 | Beef | Unit cost | -$42K | Purchasing | Confirm with suppliers whether the Beef cost increase is lasting; renegotiate or reprice | November 2026 close | Open |
+| A2 | Westside | Volume | -$15K | Westside store manager | Find the cause of the unit shortfall (traffic, staffing, stock) and agree a recovery plan | November 2026 close | Open |
+| A3 | Downtown | Volume | -$2.1K | Downtown store manager | Find the cause of the unit shortfall (traffic, staffing, stock) and agree a recovery plan | November 2026 close | Open |
+
+These 3 items cover $59K of the $67K in unfavorable gross profit effects (88%). Owners fill in status and result. At the next close, compare each item with the same area and driver in the new month's bridge.
+
 ![Gross profit bridge](gp_bridge.png)
 
 ![Gross profit vs. budget by location](gp_by_location.png)
@@ -96,4 +106,4 @@ Every number in the commentary, and the source fact it matched.
 | 14.2% | verified | `locations_sorted_by_revenue_variance[Westside].units_variance_pct` |
 | 5.9% | verified | `categories_sorted_by_gross_profit_variance[Poultry].units_variance_pct` |
 
-Full tables: `variance_pack.xlsx`. Facts given to the AI: `facts.json`.
+Full tables and the action log: `variance_pack.xlsx` (also `action_log.csv`). Facts given to the AI: `facts.json`.

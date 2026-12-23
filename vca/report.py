@@ -13,6 +13,7 @@ import pandas as pd  # noqa: E402
 from openpyxl.styles import Font, PatternFill  # noqa: E402
 from openpyxl.utils import get_column_letter  # noqa: E402
 
+from . import actions  # noqa: E402
 from . import variance as v  # noqa: E402
 from .facts import fmt_money  # noqa: E402
 
@@ -109,10 +110,13 @@ def _md_table(df: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
-def write_excel(df: pd.DataFrame, locs, cats: pd.DataFrame, path: Path) -> None:
+def write_excel(df: pd.DataFrame, locs, cats: pd.DataFrame, path: Path,
+                action_log: pd.DataFrame | None = None) -> None:
     loc_df = location_table(locs)
     cat_df = cats.rename(columns=lambda c: c.replace("_", " ").capitalize())
     with pd.ExcelWriter(path, engine="openpyxl") as xl:
+        if action_log is not None:
+            action_log.to_excel(xl, sheet_name="Action log", index=False)
         loc_df.to_excel(xl, sheet_name="By location", index=False)
         cat_df.to_excel(xl, sheet_name="By category", index=False)
         df.to_excel(xl, sheet_name="Detail", index=False)
@@ -130,6 +134,10 @@ def write_excel(df: pd.DataFrame, locs, cats: pd.DataFrame, path: Path) -> None:
                 elif any(k in header for k in ("revenue", "gp", "var", "volume", "mix",
                                                 "price", "cost", "effect", "cogs")):
                     fmt = '#,##0;[Red](#,##0)'
+                if ws.title == "Action log":
+                    fmt = '#,##0;[Red](#,##0)' if header == "gp impact" else None
+                    ws.column_dimensions[get_column_letter(col)].width = (
+                        70 if header.startswith("proposed") else max(14, len(header) + 2))
                 if fmt and "units" not in header:
                     for row in range(2, ws.max_row + 1):
                         ws.cell(row, col).number_format = fmt
@@ -150,7 +158,9 @@ def write_pack(df: pd.DataFrame, facts: dict, commentary: str, checks, summary: 
         {"summary": summary, "checks": [c.__dict__ for c in checks]}, indent=2))
     gp_bridge_chart(total, f"Gross profit bridge, {facts['period_label']}", out / "gp_bridge.png")
     location_chart(locs, out / "gp_by_location.png")
-    write_excel(df, locs, cats, out / "variance_pack.xlsx")
+    log, coverage = actions.build(df)
+    log.to_csv(out / "action_log.csv", index=False)
+    write_excel(df, locs, cats, out / "variance_pack.xlsx", log)
 
     n_flag = len(summary["unverified"]) + len(summary["check_label"])
     status = ("PASSED: every number matches the source data" if summary["passed"]
@@ -179,6 +189,10 @@ def write_pack(df: pd.DataFrame, facts: dict, commentary: str, checks, summary: 
 
 ---
 
+## Action log
+
+{actions.markdown(log, coverage)}
+
 ![Gross profit bridge](gp_bridge.png)
 
 ![Gross profit vs. budget by location](gp_by_location.png)
@@ -199,7 +213,7 @@ Every number in the commentary, and the source fact it matched.
 |---|---|---|
 {check_rows}
 
-Full tables: `variance_pack.xlsx`. Facts given to the AI: `facts.json`.
+Full tables and the action log: `variance_pack.xlsx` (also `action_log.csv`). Facts given to the AI: `facts.json`.
 """
     path = out / "report.md"
     path.write_text(md)

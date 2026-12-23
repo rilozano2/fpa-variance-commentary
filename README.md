@@ -21,7 +21,7 @@ From [`examples/2026-10/report.md`](examples/2026-10/report.md), written by Clau
 
 ![Gross profit bridge](examples/2026-10/gp_bridge.png)
 
-The full pack also includes a location chart, location and category tables, an Excel workbook (`variance_pack.xlsx`) and the number check detail.
+The full pack also includes an action log, a location chart, location and category tables, an Excel workbook (`variance_pack.xlsx`) and the number check detail.
 
 ## How it works
 
@@ -72,6 +72,24 @@ To prove it works, [`examples/tampered/`](examples/tampered/) takes the real com
 - a sentence that names two stores and swaps their numbers
 - reasoning or causes that are not in the data (the prompt tells Claude to frame these as questions to confirm)
 
+## The action log
+
+Commentary explains a variance; the action log makes sure someone owns it. The pack ends each month with the largest unfavorable gross profit effects, each with an owner, a proposed action and a review date:
+
+| ID | Area | Driver | GP impact | Owner | Proposed action (to confirm) | Review at |
+|---|---|---|---:|---|---|---|
+| A1 | Beef | Unit cost | -$42K | Purchasing | Confirm with suppliers whether the Beef cost increase is lasting; renegotiate or reprice | November 2026 close |
+| A2 | Westside | Volume | -$15K | Westside store manager | Find the cause of the unit shortfall (traffic, staffing, stock) and agree a recovery plan | November 2026 close |
+| A3 | Downtown | Volume | -$2.1K | Downtown store manager | Find the cause of the unit shortfall (traffic, staffing, stock) and agree a recovery plan | November 2026 close |
+
+These 3 items cover $59K of the $67K in unfavorable gross profit effects (88%).
+
+- **Built by rules, not by the AI,** so owners and amounts can't be invented. Each effect goes to the level where someone can act on it: unit cost and price by category (purchasing, category manager), volume and mix by location (store manager, merchandising).
+- **The amounts add up.** The two cuts don't overlap: category price and cost effects sum to the company's, and location volume and mix effects sum to the company's. That's what makes the coverage line meaningful, and a test checks it.
+- **Actions are things to confirm,** because the cause isn't in the data. Status and result columns are left for the owner to fill in; at the next close, compare each item with the same area and driver in the new month's bridge.
+
+It's in the report, as a tab in `variance_pack.xlsx` and as `action_log.csv`.
+
 ## Run it
 
 ```bash
@@ -95,11 +113,12 @@ Three ways to draft the commentary (`--backend`):
 
 ## Tests
 
-`pytest` runs 12 tests:
+`pytest` runs 15 tests:
 - every location's revenue and gross profit bridge reconciles to the dollar
 - category and company totals tie out to the source data
 - the planted business stories in the sample data show up in the results
 - the checker flags invented numbers, wrong rounding and numbers pinned on the wrong location, and ignores years and list markers
+- the action log's effects tie to the company bridge, it picks the largest unfavorable items with the right owners, and review dates roll over the year
 
 ## Project structure
 
@@ -108,6 +127,7 @@ vca/variance.py      price / volume / mix / cost bridges
 vca/facts.py         facts payload + display formatting
 vca/writer.py        prompt and the three backends
 vca/validate.py      the number check
+vca/actions.py       action log: owners, proposed actions, coverage
 vca/report.py        Markdown report, charts, Excel workbook
 scripts/             sample data generator
 examples/2026-10/    a real run, including Claude's commentary
